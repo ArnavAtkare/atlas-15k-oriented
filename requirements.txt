@@ -1,0 +1,9 @@
+numpy
+opencv-python-headless
+pyarrow
+requests
+scipy
+tifffile
+torch
+einops
+timm
